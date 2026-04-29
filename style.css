@@ -1,0 +1,140 @@
+body {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  background: #0F0F0F;
+  color: #F8F8F8;
+  text-align: center;
+}
+
+/* hide radios */
+input {
+  display: none;
+}
+
+/* NAV */
+nav {
+  display: flex;
+  justify-content: flex-end;
+  background: #000;
+  padding: 12px 25px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+}
+
+nav label {
+  color: #F8F8F8;
+  margin: 0 12px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+nav label:hover {
+  color: #5DD62C;
+}
+
+/* SECTION BASE */
+.section {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  right: 0;
+  padding: 80px 20px;
+
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ACTIVE SECTION */
+#homeTab:checked ~ .home,
+#aboutTab:checked ~ .about,
+#projectsTab:checked ~ .projects,
+#contactTab:checked ~ .contact {
+  opacity: 1;
+  pointer-events: auto;
+  position: relative;
+}
+
+/* TITLES (ALL SAME COLOR NOW) */
+.section h2 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  color: #5DD62C;
+}
+
+/* TEXT */
+.home-content,
+.section p {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: left;
+  line-height: 1.7;
+}
+
+/* GREEN TEXT */
+span {
+  color: #5DD62C;
+}
+
+/* PROJECT BOX */
+.project-box {
+  background: #202020;
+  margin: 10px auto;
+  padding: 15px;
+  max-width: 400px;
+  border-left: 4px solid #5DD62C;
+}
+
+/* LINKS */
+a {
+  color: #5DD62C;
+  text-decoration: none;
+}
+
+/* CONTACT FORM */
+.contact-form {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  color: #F8F8F8;
+  padding: 12px;
+  border-radius: 6px;
+  outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #5DD62C;
+  box-shadow: 0 0 8px rgba(93, 214, 44, 0.3);
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #888;
+}
+
+.contact-form button {
+  background: #5DD62C;
+  color: #0F0F0F;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.contact-form button:hover {
+  background: #4bbd22;
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Portfolio Tabs</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- RADIO SYSTEM -->
+<input type="radio" name="tab" id="homeTab" checked>
+<input type="radio" name="tab" id="aboutTab">
+<input type="radio" name="tab" id="projectsTab">
+<input type="radio" name="tab" id="contactTab">
+
+<!-- NAV -->
+<nav>
+  <label for="homeTab">Home</label>
+  <label for="aboutTab">About</label>
+  <label for="projectsTab">Projects</label>
+  <label for="contactTab">Contact</label>
+</nav>
+
+<!-- HOME -->
+<div class="section home">
+  <div class="home-content">
+    <h2 class="title">My Portfolio</h2>
+
+    <h3>Hello, I'm <span>Harvey Brian A. Buco</span></h3>
+
+    <p>
+      I made this website for school purposes only. I am trying to improve my knowledge in coding by building this portfolio. Through this, I hope to gain experience.:) :)
+    </p>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<div class="section about">
+  <h2>About Me</h2>
+
+  <p>
+    I'm Harvey Brian A. Buco, a student of Cordova Public College. I enjoy spending my free time going for walks, listening to music, or playing games. I made this website for school purposes only, specifically as my portfolio. My preferred theme is black, green, and white because it is my favorite color palette. This project is special to me because it’s the first time I’ve truly invested my time into something like this, not just because it is required, but because I genuinely enjoy it. I hope you appreciate what I have created :>
+  </p>
+</div>
+
+<!-- PROJECTS -->
+<div class="section projects">
+  <h2>Projects</h2>
+
+  <div class="project-box">
+    <a href="https://myzxrawr.netlify.app/">Class Grade</a>
+  </div>
+
+  <div class="project-box">
+    <a href="https://arbiiigwapooo.netlify.app/home">Mini Website</a>
+  </div>
+
+  <div class="project-box">
+    <a href="https://webpowster.netlify.app/">Web Poster</a>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<div class="section contact">
+  <h2>Contact Me</h2>
+
+  <form class="contact-form">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</div>
+
+</body>
+</html>
